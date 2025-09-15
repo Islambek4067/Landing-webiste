@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    @import url("https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Lexend+Deca:wght@100..900&family=Playfair:ital,opsz,wght@0,5..1200,700;1,5..1200,700&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+    body {
+      padding: 0px 30px 50px 30px;
+      background-color: #1b1b1b;
+      background-image: url(cube.svg);
+      background-repeat: no-repeat;
+      background-position: 340px 340px;
+      min-height: 100vh;
+      background-size: 600px 600px;
+      color: white;
+      font-family: "Prompt", sans-serif;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .left-side {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 100px;
+    }
+    .left-side > div {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      width: 200px;
+    }
+    .right-side {
+      width: 420px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 50px;
+    }
+    .blog-con {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 60px;
+    }
+    .write {
+      height: 10px;
+      border: 1px solid #ffff;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 10px 10px 10px;
+      border-radius: 20px;
+    }
+    input {
+      border: none;
+      background: none;
+      outline: none;
+      color: #ffffff;
+    }
+    h1 {
+      font-size: 60px;
+      text-align: center;
+      font-family: "Prompt", sans-serif;
+      font-weight: 200;
+      background: linear-gradient(#ffffff, #ffffff70); 
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .container {
+      display: flex;
+      justify-content: space-between;
+      margin-top: 90px;
+      width: 90%;
+    }
+    button {
+      border: none;
+      width: 125px;
+      background: linear-gradient( to right,#7e61ffa3, #ffbc7eb1);
+      padding: 15px;
+      border-radius: 10px;
+      color: white;
+      
+    }
+  </style>
+  <body>
+    <header>
+      <div class="left-side">
+        <img style="align-self: center" src="Logo.svg" alt="" />
+
+        <div>
+          <p>Features</p>
+          <p>Catalog</p>
+        </div>
+      </div>
+      <img src="account_circle.svg" alt="" />
+      <div class="right-side">
+        <div class="blog-con">
+          <p>Blogs</p>
+          <p>Contact</p>
+        </div>
+        <div>
+          <div class="write">
+            <input type="text" placeholder="I'm looking for..." />
+            <img src="search.svg" alt="" />
+          </div>
+        </div>
+      </div>
+    </header>
+    <h1>
+      Rebuilding the Future, One <br />
+      Block at a Time
+    </h1>
+    <div class="container">
+      <div
+        style="
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+          height: 530px;
+          align-items: center;
+        "
+      >
+        <div style="display: flex; gap: 10px; margin-left: 120px">
+          <img
+            style="align-self: self-start; margin-top: 24px; opacity: 0.63;"
+            src="just line.svg"
+            alt=""
+          />
+          <div style="align-self: self-start">
+            <div style="display: flex; flex-direction: column">
+              <p style="font-size: 15px;color: #FFFFFF63;">
+                From secure smart contracts to scalable <br />
+                digital assets, we give developers and <br />
+                innovators
+              </p>
+              <button>Get Started</button>
+            </div>
+          </div>
+        </div>
+        <div
+          style="
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: center;
+          "
+        >
+          <div
+            style="
+              background: linear-gradient(#ffffff08, #7e61ff19);
+              display: flex;
+              flex-direction: column;
+              width: 175px;
+              height: 110px;
+              padding: 20px;
+              gap: 10px;
+            "
+          >
+            <h3 style="margin: 0; padding: 0; font-weight: 300;font-style: italic ;">
+              API REQUESTS <br />
+              HANDLED
+            </h3>
+            <p style="align-self: end; margin-bottom: 0px; padding-bottom: 0px;color: #FFFFFF63;">
+              Learn More
+            </p>
+          </div>
+          <div style="display: flex; gap: 20px">
+            <img src="Instagram icon.svg" alt="" />
+            <img src="Dribbble icon.svg" alt="" />
+            <img src="Behance icon.svg" alt="" />
+          </div>
+        </div>
+      </div>
+      <div
+        style="
+          display: flex;
+          flex-direction: column;
+          justify-content: space-between;
+          height: 525px;
+          margin-top: -50px;
+        "
+      >
+        <div style="display: flex; gap: 20px">
+          <img
+            style="
+              align-self: self-start;
+              width: 40px;
+              height: 40px;
+              margin-top: 10px;
+            "
+            src="security icon.svg"
+            alt=""
+          />
+          <h3 style="font-weight: 300;font-style: italic;">Validators <br />Securing Network</h3>
+        </div>
+
+        <div
+          style="
+            display: flex;
+            gap: 30px;
+            align-items: center;
+            margin-left: 100px;
+          "
+        >
+          <img style="height: 350px; flex: 1" src="style line.svg" alt="" />
+          <div
+            style="
+              flex: 8;
+              display: flex;
+              flex-direction: column;
+              justify-content: space-between;
+              height: 300px;
+            "
+          >
+            <div style="display: flex; flex-direction: column">
+              <h2 style="margin-top: -35px; font-weight: 300;">450K+</h2>
+              <p style="font-size: 15px;color: #FFFFFF63;">
+                Number of smart contracts <br />
+                successfully deployed on <br />
+                our chain.
+              </p>
+            </div>
+            <div>
+              <h2 style="margin-top: -10px;font-weight: 300">5M+</h2>
+              <p style="font-size: 15px; color: #FFFFFF63;">
+                Total number of validated <br />
+                blocks on the Cubix <br />
+                blockchain.
+              </p>
+            </div>
+            <h2 style="margin-top: 10px; font-size: 20px;font-weight: 400">TRANSACTIONS</h2>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
